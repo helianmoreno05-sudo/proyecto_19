@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cliente Reddit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Cliente Reddit</h1>
+
+    <div id="contenedor">
+        <!-- los carriles -->
+        <div id="carriles"></div>
+
+        <div class="lado-mas">
+            <button id="btnMas" class="btn-mas">+</button>
+        </div>
+    </div>
+
+    <!-- ventana para agregar -->
+    <div id="popup" class="popup oculto">
+        <div class="popup-caja">
+            <p>Escribe el nombre del subreddit</p>
+            <input type="text" id="inputNombre" placeholder="ej: technology">
+            <p id="error" class="error"></p>
+            <button id="btnAgregar">Agregar Subreddit</button>
+            <button id="btnCerrar" class="btn-cerrar">Cancelar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
